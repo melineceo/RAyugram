@@ -1,0 +1,103 @@
+[package]
+name = "rayugram"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "A fast native Telegram client inspired by AyuGram"
+license = "GPL-3.0-only"
+
+[dependencies]
+rayugram-connection = { path = "crates/connection" }
+indexmap = "2.14"
+aes = { version = "0.9.4", features = ["zeroize"] }
+grammers-crypto = "0.12.0"
+num-bigint = "0.5.1"
+ring = "0.17.14"
+arboard = { version = "3.7", default-features = false }
+anyhow = "1.0.104"
+base64 = "0.22.1"
+flate2 = "1"
+zip = { version = "4.6.1", default-features = false, features = ["deflate-flate2"] }
+latex-rust = "=2.1.1"
+resvg = { version = "0.47", default-features = false }
+rasterlottie = { version = "0.3", default-features = false }
+chrono = "0.4.45"
+cpal = "0.16"
+directories = "6.0.0"
+eframe = { version = "0.37.0", default-features = false, features = ["clipboard", "default_fonts", "glow", "links", "system_fonts"] }
+fontique = "0.11.1"
+grammers-client = { version = "0.12.0", default-features = false, features = ["fs"] }
+grammers-mtsender = "0.12.0"
+grammers-session = "0.12.0"
+grammers-tl-types = "0.12.0"
+html-escape = "0.2"
+image = { version = "0.25.10", default-features = false, features = ["gif", "jpeg", "png", "webp"] }
+ogg = "0.9"
+openh264 = "0.9"
+mp4 = "0.14"
+mime_guess = "2.0.5"
+ntgcalls = "=3.0.7"
+nnnoiseless = { version = "0.5.2", default-features = false }
+symphonia = { version = "0.5.5", default-features = false, features = ["mp3"] }
+opura = "0.2.14"
+qrcode = { version = "0.14.1", default-features = false }
+qrcodegen = "1.8.0"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rfd = "0.18.0"
+libsql = { version = "0.10.0", default-features = false, features = ["core"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.149"
+zeroize = "1.9.2"
+skrifa = "0.44"
+tokio = { version = "1.54.1", features = ["fs", "net", "io-util", "macros", "rt-multi-thread", "sync", "time"] }
+toml = "1.2.1"
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "fmt"] }
+regex = "1"
+icu_properties = "2.4.0"
+unicode-bidi = "0.3.18"
+unicode-segmentation = "1"
+uuid = { version = "1", features = ["v4"] }
+sk-vpx-sys = "0.9.0"
+hwcodec = { version = "0.1.0", default-features = false, features = ["libvpx"] }
+webm-iterable = "0.7.1"
+
+[target.'cfg(windows)'.dependencies]
+clipboard-win = "5.4.3"
+raw-window-handle = "0.6"
+windows-future = "0.3.2"
+windows-version = "0.1.7"
+windows = { version = "0.62.2", features = ["Foundation", "Security_Credentials_UI", "Win32_System_WinRT", "Globalization", "Graphics_Imaging", "Media_Ocr", "Security_Cryptography", "Storage_Streams", "Win32_Media_MediaFoundation", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_UI_Shell_PropertiesSystem", "Win32_Storage_EnhancedStorage", "Win32_System_RemoteDesktop", "Data_Xml_Dom", "UI_Notifications", "Foundation_Collections", "Win32_System_Variant", "Win32_UI_WindowsAndMessaging", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_Globalization", "Win32_Storage_FileSystem"] }
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Networking_WindowsWebServices", "Win32_System_LibraryLoader", "Win32_Globalization", "Win32_Graphics_Gdi", "Win32_Storage_FileSystem", "Win32_Security_Cryptography", "Win32_System_Power", "Win32_System_Registry", "Win32_System_SystemInformation", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_Shell_Common", "Win32_System_Com", "Win32_UI_WindowsAndMessaging"] }
+idna = "1.1.0"
+wry = { version = "0.58.2", default-features = false }
+webview2-com = "0.39.1"
+
+[build-dependencies]
+embed-resource = "3.0.12"
+dotenvy = "0.15.7"
+image = { version = "0.25.10", default-features = false, features = ["webp"] }
+
+[patch.crates-io]
+grammers-mtsender = { path = "vendor/grammers-mtsender" }
+ntgcalls-sys = { path = "vendor/ntgcalls-sys" }
+
+# The test profile inherits these settings. Keep source locations for backtraces
+# without retaining full debug symbols and incremental state for each test binary.
+[profile.dev]
+debug = "line-tables-only"
+incremental = false
+
+[profile.dev.package."*"]
+debug = 0
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+
+[dev-dependencies]
+grammers-mtproto = "0.12.0"
+rxing = { version = "0.9.4", default-features = false, features = ["qrcode", "decoders", "encoding_rs"] }

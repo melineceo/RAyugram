@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title">
+  <title id="title">RAyugram · Орбита</title>
+  <defs>
+    <clipPath id="horizon"><circle cx="600" cy="600" r="592"/></clipPath>
+    <linearGradient id="limb" x1="0" y1="0" x2="1" y2=".84">
+      <stop stop-color="#29507e"/>
+      <stop offset=".17" stop-color="#61fff4"/>
+      <stop offset=".4" stop-color="#7772ee"/>
+      <stop offset=".65" stop-color="#5c38ff"/>
+      <stop offset=".87" stop-color="#cf42ff"/>
+      <stop offset="1" stop-color="#ff91fa"/>
+    </linearGradient>
+    <radialGradient id="deep" cx=".46" cy=".51" r=".62">
+      <stop stop-color="#080334"/>
+      <stop offset=".58" stop-color="#120745"/>
+      <stop offset=".88" stop-color="#19115c"/>
+      <stop offset="1" stop-color="#261474"/>
+    </radialGradient>
+    <radialGradient id="dawn" cx=".083" cy=".074" r=".55">
+      <stop stop-color="#20f2ff"/>
+      <stop offset=".31" stop-color="#0b83bc"/>
+      <stop offset=".7" stop-color="#002866" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#030e66" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dusk" cx=".93" cy=".897" r=".59">
+      <stop stop-color="#f455ff"/>
+      <stop offset=".24" stop-color="#9414f0"/>
+      <stop offset=".62" stop-color="#5203bc" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#37078b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#fffff5"/>
+      <stop offset=".12" stop-color="#a1d8ff" stop-opacity=".91"/>
+      <stop offset=".26" stop-color="#548fff" stop-opacity=".59"/>
+      <stop offset=".55" stop-color="#4d43ff" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#5929ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orbit" gradientUnits="userSpaceOnUse" x1="105" y1="592" x2="448" y2="1052">
+      <stop stop-color="#064ab8" stop-opacity=".12"/>
+      <stop offset=".24" stop-color="#06eaff"/>
+      <stop offset=".43" stop-color="#79d8ff"/>
+      <stop offset=".64" stop-color="#8398ff"/>
+      <stop offset=".78" stop-color="#c39fff"/>
+      <stop offset=".93" stop-color="#69eeff"/>
+      <stop offset="1" stop-color="#8bfaff" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#655bff" stop-opacity="0"/>
+      <stop offset=".17" stop-color="#008fe6"/>
+      <stop offset=".46" stop-color="#26fcff"/>
+      <stop offset="1" stop-color="#82ffff"/>
+    </linearGradient>
+    <linearGradient id="ice" gradientUnits="userSpaceOnUse" x1="370" y1="423" x2="541" y2="766">
+      <stop stop-color="#fff9eb"/>
+      <stop offset=".59" stop-color="#e6faff"/>
+      <stop offset="1" stop-color="#82dfff"/>
+    </linearGradient>
+    <linearGradient id="frost" x1=".25" y1=".76" x2="1" y2=".93">
+      <stop stop-color="#95dfff"/>
+      <stop offset=".62" stop-color="#b2bdfa"/>
+      <stop offset="1" stop-color="#d8cdff"/>
+    </linearGradient>
+    <linearGradient id="glacier" x1=".87" y1=".08" x2=".23" y2=".98">
+      <stop stop-color="#fcf2e7"/>
+      <stop offset="1" stop-color="#9cdaff"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1=".6" x2="1" y2=".84">
+      <stop stop-color="#eee8ff"/>
+      <stop offset=".4" stop-color="#fff7fb"/>
+      <stop offset="1" stop-color="#dab7ff"/>
+    </linearGradient>
+    <linearGradient id="crown" x1="0" y1="1" x2=".86" y2=".04">
+      <stop stop-color="#8056fd"/>
+      <stop offset=".53" stop-color="#c981fa"/>
+      <stop offset="1" stop-color="#ff97f7"/>
+    </linearGradient>
+    <linearGradient id="leg" x1=".04" y1=".18" x2=".9" y2=".81">
+      <stop stop-color="#8b45f5"/>
+      <stop offset=".54" stop-color="#cb3dfb"/>
+      <stop offset="1" stop-color="#fe60ec"/>
+    </linearGradient>
+    <linearGradient id="keel" x1=".4" y1="0" x2=".57" y2="1">
+      <stop stop-color="#deb3ff"/>
+      <stop offset=".5" stop-color="#9655f5"/>
+      <stop offset="1" stop-color="#b66afd"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1=".04" x2=".82" y2=".86">
+      <stop stop-color="#efd0ff"/>
+      <stop offset="1" stop-color="#c17afe"/>
+    </linearGradient>
+  </defs>
+  <!-- The disc and orbital path remain separate from the monogram. -->
+  <g id="sky">
+    <circle cx="600" cy="600" r="600" fill="url(#limb)"/>
+    <circle cx="600" cy="600" r="593" fill="url(#deep)"/>
+    <circle cx="600" cy="600" r="593" fill="url(#dawn)"/>
+    <circle cx="600" cy="600" r="593" fill="url(#dusk)"/>
+    <circle cx="600" cy="600" r="592" fill="none" stroke="#130b4b" stroke-opacity=".5" stroke-width="2"/>
+  </g>
+  <g id="flight" clip-path="url(#horizon)">
+    <path fill="url(#orbit)" d="M310 554C179 658 101 757 135 830C171 911 377 980 655 994C350 996 142 933 103 845C55 739 193 622 310 554Z"/>
+    <path fill="url(#trail)" d="M632 329Q748 276 946 264Q758 284 653 340Z"/>
+    <circle cx="946" cy="252" r="142" fill="url(#halo)"/>
+    <path fill="#fffdf6" d="M946 170C950 234 959 248 1026 252C959 256 950 268 946 335C942 268 933 256 866 252C933 248 942 234 946 170Z"/>
+  </g>
+  <g id="stars" fill="#f7f3ff">
+    <circle cx="567" cy="151" r="32" fill="url(#halo)" opacity=".7"/>
+    <circle cx="259" cy="370" r="28" fill="url(#halo)" opacity=".7"/>
+    <circle cx="894" cy="904" r="29" fill="url(#halo)" opacity=".65"/>
+    <path d="M567 137Q568 150 581 151Q568 152 567 165Q566 152 553 151Q566 150 567 137Z"/>
+    <path d="M259 357Q260 369 272 370Q260 371 259 383Q258 371 246 370Q258 369 259 357Z"/>
+    <path d="M163 460Q164 470 174 471Q164 472 163 482Q162 472 152 471Q162 470 163 460Z"/>
+    <path d="M894 890Q895 903 908 904Q895 905 894 918Q893 905 880 904Q893 903 894 890Z"/>
+  </g>
+  <g id="left-wing">
+    <path fill="url(#ice)" d="M506 245C514 232 532 240 529 254L410 789Q408 799 398 799H176C167 799 163 790 168 782Z"/>
+    <path fill="url(#frost)" d="M169 796L385 608L519 298L410 789Q408 799 398 799H176Q171 799 169 796Z"/>
+    <path fill="url(#glacier)" d="M509 343L410 789Q408 799 398 799H318Z"/>
+  </g>
+  <g id="tail-fins">
+    <path fill="url(#tail)" d="M520 473C523 460 542 461 542 475V905Q542 919 531 912L448 801Q445 797 446 791Z M584 475C584 461 603 460 606 473L678 791Q679 797 676 801L595 912Q584 919 584 905Z"/>
+    <path fill="#c4a7f6" opacity=".53" d="M446 796L542 686V905Q542 919 531 912L448 801Z"/>
+    <path fill="#a579fa" opacity=".31" d="M584 694L678 796L676 801L595 912Q584 919 584 905Z"/>
+  </g>
+  <g id="right-wing-r">
+    <path fill="url(#crown)" fill-rule="evenodd" d="M625 245L726 386H842C931 386 986 440 986 512C986 571 957 611 899 629L1049 799H902L764 651L790 767L806 771Q814 773 814 782V799H699V782Q699 773 707 771L716 768L604 254C601 240 617 233 625 245ZM730 461L756 576H813C851 576 880 552 880 517C880 482 853 461 813 461Z"/>
+    <path fill="url(#leg)" d="M698 686L982 546Q970 608 899 629L1049 799H902L764 651L790 767L806 771Q814 773 814 782V799H699V782Q699 773 707 771L716 768Z"/>
+    <path fill="url(#keel)" d="M604 254C601 240 617 233 625 245L697 461L698 686Z"/>
+    <path fill="url(#fold)" d="M604 254C601 240 617 233 625 245L726 386L697 461Z"/>
+  </g>
+</svg>

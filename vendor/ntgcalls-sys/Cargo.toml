@@ -1,0 +1,9 @@
+[package]
+name = "ntgcalls-sys"
+version = "3.0.7"
+edition = "2024"
+description = "NTgCalls C ABI, linked against the shared library"
+license = "LGPL-3.0-only"
+repository = "https://github.com/pytgcalls/ntgcalls"
+links = "ntgcalls"
+publish = false

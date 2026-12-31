@@ -1,0 +1,46 @@
+name: "Ошибка · Bug report"
+description: "Сообщить о проблеме в RAyugram Desktop · Report a problem in RAyugram Desktop"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Пишите по-русски или по-английски. Не публикуйте данные входа, API hash, .env, сессии, базы и личные сообщения. Закройте личные данные на скриншотах.
+
+        English and Russian are welcome. Redact screenshots and leave out login codes, API hashes, .env, session files, databases and private messages.
+  - type: input
+    id: version
+    attributes:
+      label: "Версия RAyugram · App version"
+      description: "О программе · About"
+      placeholder: "0.1.0 x64"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: "Версия Windows · Windows version"
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Как повторить · Steps to reproduce"
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: "Что произошло · What happened"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Что ожидалось · What you expected"
+    validations:
+      required: true
