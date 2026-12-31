@@ -293,10 +293,11 @@ namespace RAyugram.Setup {
         static int Main(string[] args) {
             var pc = new Deployment { Russian = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "ru" };
             try {
-                if (args.Length == 1 && args[0] == "--uninstall") {
-                    var path = pc.Registered;
-                    if (path == null || !String.Equals(Deployment.Self, Path.Combine(path, Deployment.Uninstaller),
-                        StringComparison.OrdinalIgnoreCase)) return 1;
+                var path = pc.Registered;
+                bool installedCopy = !String.IsNullOrEmpty(path) && String.Equals(Deployment.Self,
+                    Path.Combine(path, Deployment.Uninstaller), StringComparison.OrdinalIgnoreCase);
+                if ((args.Length == 0 && installedCopy) || (args.Length == 1 && args[0] == "--uninstall")) {
+                    if (!installedCopy) return 1;
                     // A separate confirmation window can remove the installed copy without a reboot.
                     var temp = Path.Combine(Path.GetTempPath(), "RAyugram-Remove-" + Guid.NewGuid().ToString("N") + ".exe");
                     File.Copy(Deployment.Self, temp);
