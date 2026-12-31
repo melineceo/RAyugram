@@ -47,6 +47,18 @@ fn main() -> Result<(), Box<dyn Error>> {
     }
     build_palette::generate()?;
     build_sprites::generate()?;
+    println!("cargo:rustc-check-cfg=cfg(rayugram_release_input)");
+    println!("cargo:rerun-if-env-changed=RAYUGRAM_RELEASE_INPUT");
+    if let Some(input) = env::var_os("RAYUGRAM_RELEASE_INPUT") {
+        // The release tool holds this file open only while compiling. Never put its
+        // contents in build-script output, compiler arguments or Cargo's env cache.
+        let input = Path::new(&input);
+        if !input.is_absolute() || !input.is_file() {
+            return Err("Release input is unavailable".into());
+        }
+        println!("cargo:rustc-cfg=rayugram_release_input");
+        return Ok(());
+    }
     println!("cargo:rerun-if-changed=.env");
     println!("cargo:rerun-if-env-changed=RAYUGRAM_API_ID");
     println!("cargo:rerun-if-env-changed=RAYUGRAM_API_HASH");

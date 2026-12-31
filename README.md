@@ -21,9 +21,20 @@
 
 ## С чего начать
 
+<!-- download:start -->
 Сейчас доступны **исходники версии 0.1.0**. Первый установщик для Windows x64 появится в [Releases](https://github.com/melineceo/RAyugram/releases) после проверки сборки. Портативной версии пока нет. Кнопка **Code → Download ZIP** скачивает исходный код без вложенных репозиториев. Для самостоятельной сборки воспользуйтесь [инструкцией с Git](./docs/BUILD.md).
+<!-- download:end -->
 
 Если хотите узнать о выходе установщика, выберите на GitHub **Watch → Custom → Releases**.
+
+<details>
+<summary><b>Как выглядит установщик</b></summary>
+
+<p align="center"><img src="./docs/setup-ru.png" width="666" alt="Установщик RAyugram с выбором папки, ярлыка, трея и автозапуска"></p>
+
+Пример окна на тестовом пакете. Размер загрузки зависит от версии. Мастер получает пакет приложения из этого репозитория. Проверка SHA-256 выполняется до установки.
+
+</details>
 
 ## Что умеет RAyugram
 
@@ -65,3 +76,5 @@
 RAyugram — независимый проект [Hackerstone](https://t.me/hackerstonecorp). Спасибо авторам [AyuGram Desktop](https://github.com/AyuGram/AyuGramDesktop), [Telegram Desktop](https://github.com/telegramdesktop/tdesktop), [grammers](https://github.com/Lonami/grammers) и [NTgCalls](https://github.com/pytgcalls/ntgcalls).
 
 [Лицензия GNU GPL v3](./LICENSE) · [Ресурсы и лицензии компонентов](./docs/NOTICES.md)
+
+Для сопровождающих проекта — [выпуск версии через Release.bat](./docs/RELEASE.md).

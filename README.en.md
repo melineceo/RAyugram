@@ -21,9 +21,20 @@
 
 ## Getting started
 
+<!-- download:start -->
 **The source for version 0.1.0 is available now.** The first Windows x64 installer will appear in [Releases](https://github.com/melineceo/RAyugram/releases) after the build is tested. There is no portable edition yet. GitHub’s **Code → Download ZIP** omits submodules. To build from source, follow the [Git instructions](./docs/BUILD.md#english).
+<!-- download:end -->
 
 For a notification when the installer ships, choose **Watch → Custom → Releases** on GitHub.
+
+<details>
+<summary><b>Preview the installer</b></summary>
+
+<p align="center"><img src="./docs/setup-en.png" width="666" alt="RAyugram setup showing the destination, shortcut, tray and startup options"></p>
+
+This preview uses a test package. Download size varies by version. Setup downloads the application package from this repository and checks its SHA-256 before installing.
+
+</details>
 
 ## What you can do
 
@@ -65,3 +76,5 @@ Browse the chat folders you already use on Telegram, reply in a forum topic, wat
 RAyugram is an independent project by [Hackerstone](https://t.me/hackerstonecorp). Thanks to the developers of [AyuGram Desktop](https://github.com/AyuGram/AyuGramDesktop), [Telegram Desktop](https://github.com/telegramdesktop/tdesktop), [grammers](https://github.com/Lonami/grammers) and [NTgCalls](https://github.com/pytgcalls/ntgcalls).
 
 [GNU GPL v3](./LICENSE) · [Credits and third-party notices](./docs/NOTICES.md)
+
+For maintainers — [publishing with Release.bat](./docs/RELEASE.md#english).

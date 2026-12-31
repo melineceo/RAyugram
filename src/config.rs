@@ -45,8 +45,12 @@ pub struct Settings {
     pub(crate) send_files: crate::telegram::attachments::Way,
     #[serde(default)]
     pub(crate) delete_only_for_me:bool,
+    // Distribution builds read the application parameters from the executable.
+    // Do not duplicate them in every user's settings.toml.
+    #[cfg_attr(rayugram_release_input, serde(skip_serializing))]
     pub api_id: Option<i32>,
     #[serde(default)]
+    #[cfg_attr(rayugram_release_input, serde(skip_serializing))]
     pub api_hash: String,
     #[serde(skip)]
     pub embedded_credentials: bool,
@@ -529,7 +533,15 @@ impl Settings {
     }
 
     pub fn apply_embedded(&mut self) {
+        #[cfg(rayugram_release_input)]
+        let (id, hash) = {
+            let pair = include_str!(env!("RAYUGRAM_RELEASE_INPUT"));
+            let (id, hash) = pair.split_once('\n').expect("missing release API parameters");
+            (id.trim().parse::<i32>().ok(), hash.trim())
+        };
+        #[cfg(not(rayugram_release_input))]
         let id = option_env!("RAYUGRAM_API_ID").and_then(|id| id.trim().parse().ok());
+        #[cfg(not(rayugram_release_input))]
         let hash = option_env!("RAYUGRAM_API_HASH").unwrap_or_default().trim();
         if let (Some(id), false) = (id, hash.is_empty()) {
             self.api_id = Some(id);

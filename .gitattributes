@@ -3,6 +3,7 @@
 *.md text eol=lf
 *.toml text eol=lf
 *.ps1 text eol=crlf
+*.bat text eol=crlf
 *.cs text eol=lf
 *.xaml text eol=lf
 *.dll binary
