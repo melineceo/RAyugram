@@ -103,7 +103,7 @@ function Remove-BuildSnapshot([string]$Directory) {
 
 function Test-ApiId([string]$Id) {
     $value = 0
-    return $Id -cmatch '^[1-9][0-9]{0,9}$' -and [int]::TryParse($Id,[ref]$value) -and $value -notin 2040,17349
+    return $Id -cmatch '^[1-9][0-9]{0,9}$' -and [int]::TryParse($Id,[ref]$value)
 }
 
 function Invoke-WithBuildInput([string]$Id, [securestring]$Secret, [scriptblock]$Build) {
