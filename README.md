@@ -22,7 +22,9 @@
 ## С чего начать
 
 <!-- download:start -->
-Сейчас доступны **исходники версии 0.1.0**. Первый установщик для Windows x64 появится в [Releases](https://github.com/melineceo/RAyugram/releases) после проверки сборки. Портативной версии пока нет. Кнопка **Code → Download ZIP** скачивает исходный код без вложенных репозиториев. Для самостоятельной сборки воспользуйтесь [инструкцией с Git](./docs/BUILD.md).
+**[Скачать установщик 0.1.0 для Windows x64](https://github.com/melineceo/RAyugram/releases/download/v0.1.0/RAyugram-Setup-0.1.0-x64.exe)** · [SHA-256](https://github.com/melineceo/RAyugram/releases/download/v0.1.0/SHA256SUMS.txt)
+
+Выберите папку, ярлык, значок в трее и автозапуск. Мастер скачает приложение и недостающие компоненты. Потребуется интернет. Портативной версии пока нет. [Сборка из исходников](./docs/BUILD.md).
 <!-- download:end -->
 
 Если хотите узнать о выходе установщика, выберите на GitHub **Watch → Custom → Releases**.

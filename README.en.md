@@ -22,7 +22,9 @@
 ## Getting started
 
 <!-- download:start -->
-**The source for version 0.1.0 is available now.** The first Windows x64 installer will appear in [Releases](https://github.com/melineceo/RAyugram/releases) after the build is tested. There is no portable edition yet. GitHub’s **Code → Download ZIP** omits submodules. To build from source, follow the [Git instructions](./docs/BUILD.md#english).
+**[Download the Windows x64 installer for 0.1.0](https://github.com/melineceo/RAyugram/releases/download/v0.1.0/RAyugram-Setup-0.1.0-x64.exe)** · [SHA-256](https://github.com/melineceo/RAyugram/releases/download/v0.1.0/SHA256SUMS.txt)
+
+Choose a folder, desktop shortcut, tray and startup settings. Setup downloads the client and any missing components. An internet connection is required. There is no portable edition yet. [Build from source](./docs/BUILD.md#english).
 <!-- download:end -->
 
 For a notification when the installer ships, choose **Watch → Custom → Releases** on GitHub.
